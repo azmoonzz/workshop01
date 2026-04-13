@@ -1,0 +1,310 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\workshop01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\reports.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\reports.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\officerDashboard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\officerDashboard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\adminDashboard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\adminDashboard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\technicalDashboard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\technicalDashboard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\threats.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\threats.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\user.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\user.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\staffDashboard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\staffDashboard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\incidents.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\incidents.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\threats.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\threats.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\incidents.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\incidents.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\cirms.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\cirms.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\audit.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\audit.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\pagination.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\pagination.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\database.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\database.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\validation.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\validation.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\utils.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\utils.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\audit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{280DAE0E-831E-471F-B3FA-20B1FCB0BCBC}|workshop01\\workshop01.vcxproj|solutionrelative:workshop01\\audit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "incidents.h",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\incidents.h",
+              "RelativeDocumentMoniker": "workshop01\\incidents.h",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\incidents.h",
+              "RelativeToolTip": "workshop01\\incidents.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-11T18:34:06.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "threats.h",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\threats.h",
+              "RelativeDocumentMoniker": "workshop01\\threats.h",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\threats.h",
+              "RelativeToolTip": "workshop01\\threats.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-07T10:00:30.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "technicalDashboard.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\technicalDashboard.cpp",
+              "RelativeDocumentMoniker": "workshop01\\technicalDashboard.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\technicalDashboard.cpp",
+              "RelativeToolTip": "workshop01\\technicalDashboard.cpp",
+              "ViewState": "AgIAAD0BAAAAAAAAAAAAAPoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-03T06:37:19.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "officerDashboard.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\officerDashboard.cpp",
+              "RelativeDocumentMoniker": "workshop01\\officerDashboard.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\officerDashboard.cpp",
+              "RelativeToolTip": "workshop01\\officerDashboard.cpp",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAEMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-03T06:37:16.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "adminDashboard.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\adminDashboard.cpp",
+              "RelativeDocumentMoniker": "workshop01\\adminDashboard.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\adminDashboard.cpp",
+              "RelativeToolTip": "workshop01\\adminDashboard.cpp",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAgwK8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-03T06:37:15.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "incidents.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\incidents.cpp",
+              "RelativeDocumentMoniker": "workshop01\\incidents.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\incidents.cpp",
+              "RelativeToolTip": "workshop01\\incidents.cpp",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAAABYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-23T04:38:27.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\main.cpp",
+              "RelativeDocumentMoniker": "workshop01\\main.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\main.cpp",
+              "RelativeToolTip": "workshop01\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-22T16:05:36.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "user.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\user.cpp",
+              "RelativeDocumentMoniker": "workshop01\\user.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\user.cpp",
+              "RelativeToolTip": "workshop01\\user.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-23T04:38:30.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "staffDashboard.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\staffDashboard.cpp",
+              "RelativeDocumentMoniker": "workshop01\\staffDashboard.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\staffDashboard.cpp",
+              "RelativeToolTip": "workshop01\\staffDashboard.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-03T06:37:17.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "database.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\database.cpp",
+              "RelativeDocumentMoniker": "workshop01\\database.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\database.cpp",
+              "RelativeToolTip": "workshop01\\database.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-23T04:38:26.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "audit.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\audit.cpp",
+              "RelativeDocumentMoniker": "workshop01\\audit.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\audit.cpp",
+              "RelativeToolTip": "workshop01\\audit.cpp",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-23T04:38:25.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "threats.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\threats.cpp",
+              "RelativeDocumentMoniker": "workshop01\\threats.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\threats.cpp",
+              "RelativeToolTip": "workshop01\\threats.cpp",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAAAJcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-23T04:38:30.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "utils.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\utils.cpp",
+              "RelativeDocumentMoniker": "workshop01\\utils.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\utils.cpp",
+              "RelativeToolTip": "workshop01\\utils.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-23T04:38:31.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "validation.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\validation.cpp",
+              "RelativeDocumentMoniker": "workshop01\\validation.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\validation.cpp",
+              "RelativeToolTip": "workshop01\\validation.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-23T04:38:32.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "reports.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\reports.cpp",
+              "RelativeDocumentMoniker": "workshop01\\reports.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\reports.cpp",
+              "RelativeToolTip": "workshop01\\reports.cpp",
+              "ViewState": "AgIAAIoAAAAAAAAAAAApwJUAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-23T04:38:28.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "pagination.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\pagination.cpp",
+              "RelativeDocumentMoniker": "workshop01\\pagination.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\pagination.cpp",
+              "RelativeToolTip": "workshop01\\pagination.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-23T04:38:28.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "cirms.h",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\cirms.h",
+              "RelativeDocumentMoniker": "workshop01\\cirms.h",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\cirms.h",
+              "RelativeToolTip": "workshop01\\cirms.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-23T04:26:43.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "audit.h",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\audit.h",
+              "RelativeDocumentMoniker": "workshop01\\audit.h",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\workshop01\\workshop01\\audit.h",
+              "RelativeToolTip": "workshop01\\audit.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-23T04:26:43.137Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
